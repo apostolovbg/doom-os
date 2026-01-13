@@ -1,0 +1,23 @@
+{
+  "doc_blocks": [],
+  "installed": {
+    "config": [],
+    "core": [
+      "devcovenant"
+    ],
+    "docs": []
+  },
+  "mode": "install",
+  "options": {
+    "ci_mode": "overwrite",
+    "config_mode": "overwrite",
+    "devcov_core_include": false,
+    "docs_mode": "overwrite",
+    "license_mode": "overwrite",
+    "metadata_mode": "overwrite",
+    "preserve_custom": false,
+    "pyproject_mode": "overwrite",
+    "version_mode": "overwrite"
+  },
+  "updated_at": "2026-01-12T10:07:55.560948+00:00"
+}
